@@ -1,0 +1,103 @@
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : height
+
+                                        N
+        sex       part                Obs              N           Mean        Std Dev        Minimum        Maximum
+        ------------------------------------------------------------------------------------------------------------
+        f         high                 36             36     64.2500000      1.8727367     60.0000000     68.0000000
+        f         low                  35             35     64.8857143      2.7946528     60.0000000     72.0000000
+        m         high                 20             20     69.1500000      3.2163235     64.0000000     76.0000000
+        m         low                   9              9     70.5555556      1.8782379     68.0000000     73.0000000
+        ------------------------------------------------------------------------------------------------------------
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for height
+
+part                  N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+high                 56        60.00        64.50        65.00        67.50        76.00        66.00         3.38
+low                  44        60.00        63.00        66.00        68.00        73.00        66.05         3.49
+------------------------------------------------------------------------------------------------------------
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for height
+
+sex                   N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+f                    71        60.00        63.00        65.00        66.00        72.00        64.56         2.38
+m                    29        64.00        68.00        70.00        72.00        76.00        69.59         2.91
+------------------------------------------------------------------------------------------------------------
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+sex              2  f m     
+part             2  high low
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+                            The GLM Procedure                             
+                        Dependent Variable: height                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3       538.89492    179.63164     28.13    <.0001
+Error                  96       613.06508      6.38609                    
+Corrected Total        99      1151.96000                                 
+
+R-Square  Coeff Var  Root MSE  height Mean
+--------  ---------  --------  -----------
+0.467807    3.82774  2.527072    66.020000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+sex              1  519.46073    519.46073     81.34    <.0001
+part             1   16.70884     16.70884      2.62    0.1090
+sex:part         1    2.72535      2.72535      0.43    0.5151
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+sex              1    513.75601    513.75601     80.45    <.0001
+part             1     19.16112     19.16112      3.00    0.0865
+sex:part         1      2.72535      2.72535      0.43    0.5151
+
+     The GLM Procedure      
+  Class Level Information   
+
+Class       Levels  Values  
+--------  --------  --------
+part             2  high low
+sex              2  f m     
+
+Number of Observations Read       100
+Number of Observations Used       100
+
+                            The GLM Procedure                             
+                        Dependent Variable: height                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3       538.89492    179.63164     28.13    <.0001
+Error                  96       613.06508      6.38609                    
+Corrected Total        99      1151.96000                                 
+
+R-Square  Coeff Var  Root MSE  height Mean
+--------  ---------  --------  -----------
+0.467807    3.82774  2.527072    66.020000
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+sex              1  519.46073    519.46073     81.34    <.0001
+part             1   16.70884     16.70884      2.62    0.1090
+sex:part         1    2.72535      2.72535      0.43    0.5151
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+sex              1    513.75601    513.75601     80.45    <.0001
+part             1     19.16112     19.16112      3.00    0.0865
+sex:part         1      2.72535      2.72535      0.43    0.5151
+

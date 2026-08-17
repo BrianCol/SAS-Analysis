@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_singers_anova",
+  "source_file": "singers.sas",
+  "source_blob_sha": "0ebd4fb7ee7b7c1c0a303a107f3e0710c2ccf27c",
+  "source_commit": "1c76f3f5ca3b23f56b0975c96c5f69bb46e99c05",
+  "notes": "Two-way ANOVA + side-by-side boxplots (PROC MEANS, BOXPLOT x2, GLM x2) on inline singer height/sex/voice-part datalines (136 rows, truncated to 100 by the bundle's obs cap); unmodified from upstream, no substitution needed."
+}

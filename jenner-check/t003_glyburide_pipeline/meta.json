@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_glyburide_pipeline",
+  "source_file": "glyburide.sas",
+  "source_blob_sha": "e4dfcb4c3d5b6bcafeb80645fa2be910a296a4c3",
+  "source_commit": "1c76f3f5ca3b23f56b0975c96c5f69bb46e99c05",
+  "notes": "Full analysis pipeline (PROC PRINT, CONTENTS, MEANS, SORT, BOXPLOT, TTEST) on inline glyburide/insulin fat-mass datalines (82 rows); unmodified from upstream, no substitution needed."
+}

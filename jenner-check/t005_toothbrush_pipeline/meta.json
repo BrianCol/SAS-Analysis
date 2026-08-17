@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_toothbrush_pipeline",
+  "source_file": "toothbrush.sas",
+  "source_blob_sha": "b61765c010cd10b9098e72d36a088cdc90b9e8c8",
+  "source_commit": "1c76f3f5ca3b23f56b0975c96c5f69bb46e99c05",
+  "notes": "Richest pipeline in the repo (PROC MEANS, SORT, BOXPLOT, TTEST, GLM with residual output, GPLOT, UNIVARIATE with PROBPLOT, ODS GRAPHICS) on inline toothbrush MGI-change datalines (130 rows, truncated to 100 by the bundle's obs cap); unmodified from upstream, no substitution needed."
+}

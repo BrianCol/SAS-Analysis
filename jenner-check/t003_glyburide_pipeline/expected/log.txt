@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA glyburide
+
+NOTE: Processing inline DATALINES (82 lines)
+
+NOTE: Read 82 rows from DATALINES.
+NOTE: Wrote glyburide (82 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=glyburide
+
+NOTE: PROC PRINT completed: 82 observations printed, 3 variables
+NOTE: PROC CONTENTS data=glyburide
+
+NOTE: PROC CONTENTS completed: 82 observations, 3 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=glyburide
+
+NOTE: Read 82 rows from glyburide.
+NOTE: Wrote glyburide (82 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC BOXPLOT data=glyburide
+
+NOTE: ODS plot written: boxplot.spec.json
+NOTE: PROC TTEST data=glyburide
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.

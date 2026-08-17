@@ -1,0 +1,56 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA toothbush
+
+NOTE: Processing inline DATALINES (130 lines)
+
+NOTE: Read 100 rows from DATALINES.
+NOTE: Wrote toothbush (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC SORT data=toothbush
+
+NOTE: Read 100 rows from toothbush.
+NOTE: Wrote toothbush (100 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC BOXPLOT data=toothbush
+
+NOTE: ODS plot written: boxplot.spec.json
+NOTE: PROC TTEST data=toothbush
+
+NOTE: ODS plot written: ttest_summary.spec.json
+NOTE: PROC TTEST ODS Graphics generated.
+NOTE: PROC TTEST statement used.
+NOTE: PROC GLM data=toothbush
+
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: PROC GLM data=toothbush
+
+NOTE: OUTPUT dataset written to: /tmp/work/r_c007f01827684bfaaa498f451b0c020d/work/467b8eab-ea2f-41cf-a0f8-64b197b97223/toothbush_res.avro
+NOTE: ODS plot written: glm_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: glm_residual_histogram_panel.spec.json
+NOTE: ODS plot written: glm_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: glm_qq_plot.spec.json
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: ODS Graphics is ON (width=640px, height=480px, format=SVG).
+NOTE: DATA toothbush_res
+
+
+NOTE: Read 100 rows from toothbush_res.
+NOTE: Wrote toothbush_res (100 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC GPLOT data=toothbush_res
+
+NOTE: ODS plot written: gplot_basic.spec.json
+NOTE: PROC UNIVARIATE
+NOTE: ODS Graphics is OFF.

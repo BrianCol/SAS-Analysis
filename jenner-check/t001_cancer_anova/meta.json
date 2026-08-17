@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cancer_anova",
+  "source_file": "cancer.sas",
+  "source_blob_sha": "c9fdec82f8cb122af7e66cbff1dbe7d8ca70bac9",
+  "source_commit": "1c76f3f5ca3b23f56b0975c96c5f69bb46e99c05",
+  "notes": "Two-way ANOVA (PROC GLM x4) on inline cancer survival datalines (63 rows, type/sex/days), raw and log-transformed days; unmodified from upstream, no substitution needed."
+}

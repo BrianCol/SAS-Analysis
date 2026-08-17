@@ -1,0 +1,39 @@
+              The GLM Procedure               
+           Class Level Information            
+
+Class        Levels  Values                   
+---------  --------  -------------------------
+treatment         3  DoubleStuf Golden Regular
+
+Number of Observations Read        60
+Number of Observations Used        60
+
+                            The GLM Procedure                             
+                     Dependent Variable: milkabsgrams                     
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   2        15.59936      7.79968    117.12    <.0001
+Error                  57         3.79590      0.06659                    
+Corrected Total        59        19.39526                                 
+
+R-Square  Coeff Var  Root MSE  milkabsgrams Mean
+--------  ---------  --------  -----------------
+0.804287    3.81228  0.258059           6.769167
+
+Source           DF  Type I SS  Mean Square   F Value    Pr > F
+---------  --------  ---------  -----------  --------  --------
+treatment         2   15.59936      7.79968    117.12    <.0001
+
+Source           DF  Type III SS  Mean Square   F Value    Pr > F
+---------  --------  -----------  -----------  --------  --------
+treatment         2     15.59936      7.79968    117.12    <.0001
+
+      Means for Effect: treatment       
+
+Level           Mean   Std Dev         N
+----------  --------  --------  --------
+DoubleStuf   6.20300   0.27346        20
+Golden       6.66550   0.22106        20
+Regular      7.43900   0.27593        20
+
