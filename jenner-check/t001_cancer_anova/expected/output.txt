@@ -1,0 +1,144 @@
+                       The GLM Procedure                        
+                    Class Level Information                     
+
+Class       Levels  Values                                      
+--------  --------  --------------------------------------------
+type             6  bladder bronchus colon kidney rectum stomach
+sex              2  1 2                                         
+
+Number of Observations Read        63
+Number of Observations Used        63
+
+                             The GLM Procedure                              
+                          Dependent Variable: days                          
+
+Source                 DF  Sum of Squares    Mean Square   F Value    Pr > F
+---------------  --------  --------------  -------------  --------  --------
+Model                  11  12740917.72619  1158265.24784      2.50    0.0135
+Error                  51  23622141.35317   463179.24222                    
+Corrected Total        62  36363059.07937                                   
+
+R-Square  Coeff Var    Root MSE   days Mean
+--------  ---------  ----------  ----------
+0.350381  143.09676  680.572731  475.603175
+
+Source          DF       Type I SS    Mean Square   F Value    Pr > F
+--------  --------  --------------  -------------  --------  --------
+type             5  10763118.17698  2152623.63540      4.65    0.0014
+sex              1    758691.90461   758691.90461      1.64    0.2064
+type:sex         5   1219107.64460   243821.52892      0.53    0.7552
+
+Source          DF     Type III SS    Mean Square   F Value    Pr > F
+--------  --------  --------------  -------------  --------  --------
+type             5  10729871.06685  2145974.21337      4.63    0.0015
+sex              1   1206624.51747  1206624.51747      2.61    0.1127
+type:sex         5   1219107.64460   243821.52892      0.53    0.7552
+
+                       The GLM Procedure                        
+                    Class Level Information                     
+
+Class       Levels  Values                                      
+--------  --------  --------------------------------------------
+sex              2  1 2                                         
+type             6  bladder bronchus colon kidney rectum stomach
+
+Number of Observations Read        63
+Number of Observations Used        63
+
+                             The GLM Procedure                              
+                          Dependent Variable: days                          
+
+Source                 DF  Sum of Squares    Mean Square   F Value    Pr > F
+---------------  --------  --------------  -------------  --------  --------
+Model                  11  12740917.72619  1158265.24784      2.50    0.0135
+Error                  51  23622141.35317   463179.24222                    
+Corrected Total        62  36363059.07937                                   
+
+R-Square  Coeff Var    Root MSE   days Mean
+--------  ---------  ----------  ----------
+0.350381  143.09676  680.572731  475.603175
+
+Source          DF       Type I SS    Mean Square   F Value    Pr > F
+--------  --------  --------------  -------------  --------  --------
+sex              1      8892.35180     8892.35180      0.02    0.8903
+type             5  11512917.72979  2302583.54596      4.97    0.0009
+sex:type         5   1219107.64460   243821.52892      0.53    0.7552
+
+Source          DF     Type III SS    Mean Square   F Value    Pr > F
+--------  --------  --------------  -------------  --------  --------
+sex              1   1206624.51747  1206624.51747      2.61    0.1127
+type             5  10729871.06685  2145974.21337      4.63    0.0015
+sex:type         5   1219107.64460   243821.52892      0.53    0.7552
+
+                       The GLM Procedure                        
+                    Class Level Information                     
+
+Class       Levels  Values                                      
+--------  --------  --------------------------------------------
+type             6  bladder bronchus colon kidney rectum stomach
+sex              2  1 2                                         
+
+Number of Observations Read        63
+Number of Observations Used        63
+
+                            The GLM Procedure                             
+                       Dependent Variable: logdays                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  11        27.04539      2.45867      2.10    0.0373
+Error                  51        59.73788      1.17133                    
+Corrected Total        62        86.78327                                 
+
+R-Square  Coeff Var  Root MSE  logdays Mean
+--------  ---------  --------  ------------
+0.311643   19.85792  1.082280      5.450121
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+type             5   21.99824      4.39965      3.76    0.0057
+sex              1    0.39667      0.39667      0.34    0.5632
+type:sex         5    4.65048      0.93010      0.79    0.5590
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+type             5     17.83507      3.56701      3.05    0.0176
+sex              1      1.03368      1.03368      0.88    0.3520
+type:sex         5      4.65048      0.93010      0.79    0.5590
+
+                       The GLM Procedure                        
+                    Class Level Information                     
+
+Class       Levels  Values                                      
+--------  --------  --------------------------------------------
+sex              2  1 2                                         
+type             6  bladder bronchus colon kidney rectum stomach
+
+Number of Observations Read        63
+Number of Observations Used        63
+
+                            The GLM Procedure                             
+                       Dependent Variable: logdays                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                  11        27.04539      2.45867      2.10    0.0373
+Error                  51        59.73788      1.17133                    
+Corrected Total        62        86.78327                                 
+
+R-Square  Coeff Var  Root MSE  logdays Mean
+--------  ---------  --------  ------------
+0.311643   19.85792  1.082280      5.450121
+
+Source          DF  Type I SS  Mean Square   F Value    Pr > F
+--------  --------  ---------  -----------  --------  --------
+sex              1    0.53639      0.53639      0.46    0.5017
+type             5   21.85852      4.37170      3.73    0.0059
+sex:type         5    4.65048      0.93010      0.79    0.5590
+
+Source          DF  Type III SS  Mean Square   F Value    Pr > F
+--------  --------  -----------  -----------  --------  --------
+sex              1      1.03368      1.03368      0.88    0.3520
+type             5     17.83507      3.56701      3.05    0.0176
+sex:type         5      4.65048      0.93010      0.79    0.5590
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_oreos_anova",
+  "source_file": "classoreos.sas",
+  "source_blob_sha": "2fd43a2ba1ee356d7f51b2fec9c13aa1030b667f",
+  "source_commit": "1c76f3f5ca3b23f56b0975c96c5f69bb46e99c05",
+  "notes": "One-way ANOVA (PROC GLM with MEANS statement) on inline Oreo milk-absorption experiment datalines (60 rows, 3 treatments); unmodified from upstream, no substitution needed."
+}
